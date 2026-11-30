@@ -12,7 +12,7 @@ export default function LoginPage() {
 
   const router = useRouter();
   const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
-  const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID || '';
+  const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID || '395902746058-tsanvt1149ppct8q11cm4058jh98o79k.apps.googleusercontent.com';
 
   useEffect(() => {
     rolRef.current = rol;
