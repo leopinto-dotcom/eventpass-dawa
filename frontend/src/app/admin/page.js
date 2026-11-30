@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
-import MapaSelector from '@/components/MapaSelector';
+import MapaSelector from '../../components/MapaSelector';
 
 /**
  * Panel Exclusivo del Administrador (/admin):
